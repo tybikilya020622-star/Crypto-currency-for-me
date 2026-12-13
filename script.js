@@ -307,6 +307,7 @@ navLinks.forEach(link => {
 const themeBtn = document.getElementById('theme-toggle');
 
 function applyTheme(isLight) {
+    gtag('event', 'change-theme')
     document.body.classList.toggle('light-theme', isLight);
     if (themeBtn) {
         themeBtn.textContent = isLight ? '🌙' : '☀️';
